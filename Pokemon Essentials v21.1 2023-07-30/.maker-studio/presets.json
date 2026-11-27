@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "kinds": {
+    "tile-properties": {
+      "presets": [
+        {
+          "id": "mwz5rrtm-h29u7",
+          "name": "Grass Route 1",
+          "value": {
+            "opacity": 255,
+            "rotation": 0,
+            "saturation": 100,
+            "hue": 0,
+            "lighting": 0,
+            "flipH": false,
+            "flipV": false
+          }
+        }
+      ],
+      "folders": []
+    }
+  }
+}
