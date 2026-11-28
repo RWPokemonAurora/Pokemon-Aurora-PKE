@@ -1,20 +1,23 @@
 {
   "version": 1,
   "gameRoot": "C:\\Users\\Corpo\\Downloads\\Pokemon Essentials v21.1 2023-07-30",
-  "activeMinutes": 249,
-  "tilesPlaced": 33325,
-  "undoCount": 221,
-  "redoCount": 7,
-  "mapsCreated": 4,
-  "mapsSaved": 11,
+  "activeMinutes": 390,
+  "tilesPlaced": 57013,
+  "undoCount": 323,
+  "redoCount": 10,
+  "mapsCreated": 7,
+  "mapsSaved": 17,
   "mapEdits": {
-    "22": 3158,
-    "32": 24470,
-    "33": 5613,
-    "42": 84
+    "22": 3161,
+    "32": 25947,
+    "33": 7809,
+    "42": 84,
+    "43": 6442,
+    "48": 8715,
+    "76": 4855
   },
   "sessionCount": 6,
   "firstOpened": "2026-11-26T20:05:41.676Z",
-  "lastSaved": "2026-11-27T22:30:55.343Z",
+  "lastSaved": "2026-11-28T11:49:35.109Z",
   "custom": {}
 }
