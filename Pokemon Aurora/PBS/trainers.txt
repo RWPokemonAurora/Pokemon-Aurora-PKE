@@ -36,7 +36,7 @@ Pokemon = ELECTABUZZ,20
     Shadow = true
 #-------------------------------
 [YOUNGSTER,Ben]
-LoseText = Aww, I lost.
+LoseText = ...
 Pokemon = RATTATA,11
 Pokemon = EKANS,11
 #-------------------------------
@@ -51,11 +51,11 @@ Pokemon = FEAROW,29
 Pokemon = FURRET,29
 #-------------------------------
 [PICNICKER,Susie]
-LoseText = Defeated! Oh my!
+LoseText = ...
 Pokemon = MEOWTH,18
 #-------------------------------
 [PICNICKER,Susie,1]
-LoseText = Defeated! Oh my!
+LoseText = ...
 Pokemon = PERSIAN,32
 #-------------------------------
 [HIKER,Ford]
@@ -109,10 +109,14 @@ Pokemon = RATTATA,15
 Pokemon = SQUIRTLE,18
 #-------------------------------
 [CHAMPION,Blue]
-LoseText = A good battle indeed!
+LoseText = ...
 Pokemon = VENUSAUR,63
     Item = SITRUSBERRY
 Pokemon = CHARIZARD,63
     Item = SITRUSBERRY
 Pokemon = BLASTOISE,63
     Item = SITRUSBERRY
+#-------------------------------
+[POKELABSINDUSTRIESGRUNT,Violet]
+LoseText = ...
+Pokemon = PARAS,5

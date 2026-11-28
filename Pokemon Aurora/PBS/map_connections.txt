@@ -38,11 +38,65 @@
 47,East,8,52,West,0
 # Route 8 (69) - Safari Zone outside (66)
 69,North,0,66,South,10
-# Boren City (33) - Southern Pass (43)
-33,88,0,43,0,59
-# Southern Pass (43) - Gate-Route 1 Middle Path->Boren (42)
-43,7,90,42,0,0
 # Sorsol Town (22) - Route 1 (32)
-22,North,0,32,South,19
-# Southern Pass (43) - Birdfoot Town (48)
-43,0,0,48,80,36
+22,North,0,32,South,11
+# Boren City (33) - Route 1 (32)
+33,South,0,32,North,10
+# Route 1 (Water) (78) - Route 1 (32)
+78,South,0,32,North,60
+# Filler (81) - Route 1 (32)
+81,South,14,32,North,0
+# Route 2 (77) - Boren City (33)
+77,West,10,33,East,0
+# Filler (80) - Boren City (33)
+80,South,19,33,North,0
+# Route 1 (Water) (78) - Boren City (33)
+78,West,0,33,East,20
+# Filler (81) - Boren City (33)
+81,East,0,33,West,0
+# Birdfoot Town (48) - Route 2 (77)
+48,South,42,77,North,0
+# Filler (83) - Route 2 (77)
+83,South,54,77,North,0
+# Filler (80) - Route 2 (77)
+80,East,0,77,West,0
+# Route 1 (Water) (78) - Route 2 (77)
+78,North,0,77,South,0
+# Route 2 (2) (82) - Route 2 (77)
+82,South,0,77,North,3
+# Filler (85) - Route 2 (77)
+85,South,0,77,North,8
+# Route 3 (76) - Birdfoot Town (48)
+76,South,0,48,North,18
+# Filler (79) - Birdfoot Town (48)
+79,South,0,48,North,1
+# Filler (83) - Birdfoot Town (48)
+83,East,0,48,West,0
+# Filler (80) - Birdfoot Town (48)
+80,North,27,48,South,0
+# Route 2 (2) (82) - Birdfoot Town (48)
+82,West,0,48,East,30
+# Filler (84) - Birdfoot Town (48)
+84,West,6,48,East,0
+# Filler (79) - Route 3 (76)
+79,East,0,76,West,1
+# Filler (83) - Route 3 (76)
+83,North,30,76,South,0
+# Filler (83) - Filler (79)
+83,North,13,79,South,0
+# Filler (80) - Filler (83)
+80,North,15,83,South,0
+# Route 1 (Water) (78) - Filler (80)
+78,West,0,80,East,30
+# Filler (81) - Filler (80)
+81,North,5,80,South,0
+# Route 2 (2) (82) - Filler (80)
+82,South,0,80,North,72
+# Filler (85) - Filler (80)
+85,South,0,80,North,77
+# Filler (84) - Route 2 (2) (82)
+84,South,0,82,North,0
+# Route 1 (32) - Southern Pass (43)
+32,108,0,43,0,95
+# Filler (85) - Filler (84)
+85,West,0,84,East,13
