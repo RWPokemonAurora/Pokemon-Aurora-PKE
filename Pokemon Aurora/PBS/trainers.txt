@@ -117,6 +117,8 @@ Pokemon = CHARIZARD,63
 Pokemon = BLASTOISE,63
     Item = SITRUSBERRY
 #-------------------------------
-[POKELABSINDUSTRIESGRUNT,Violet]
+[POKELABSINDUSTRIESGRUNT,Ronald]
+Items = SWEETAPPLE
 LoseText = ...
-Pokemon = PARAS,5
+Pokemon = PARAS,3
+    Moves = ABSORB,CUT,TICKLE

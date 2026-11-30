@@ -401,6 +401,9 @@ BattleBGM = Battle Champion
 VictoryBGM = Battle victory leader
 #-------------------------------
 [POKELABSINDUSTRIESGRUNT]
-Name = Unnamed
+Name = PokeLabs Scientist
 Gender = Male
 BaseMoney = 30
+IntroBGM = Pokelabs Industries
+BattleBGM = Battle trainer
+VictoryBGM = Battle victory trainer
