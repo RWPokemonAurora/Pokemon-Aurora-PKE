@@ -37,8 +37,8 @@ Pokemon = ELECTABUZZ,20
 #-------------------------------
 [YOUNGSTER,Ben]
 LoseText = ...
-Pokemon = RATTATA,11
-Pokemon = EKANS,11
+Pokemon = RATTATA,4
+Pokemon = EKANS,5
 #-------------------------------
 [CAMPER,Jeff]
 LoseText = A very good battle, indeed!
@@ -86,9 +86,9 @@ LoseText = ...
 Pokemon = COMBUSKEN,19
 #-------------------------------
 [SWIMMER2_F,Ariel]
-LoseText = Washed out!
-Pokemon = STARYU,15
-Pokemon = GOLDEEN,11
+LoseText = ...
+Pokemon = STARYU,5
+Pokemon = GOLDEEN,3
 #-------------------------------
 [RIVAL1,Blue]
 LoseText = Not too shabby.

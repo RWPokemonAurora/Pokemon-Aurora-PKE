@@ -38,8 +38,8 @@
 47,East,8,52,West,0
 # Route 8 (69) - Safari Zone outside (66)
 69,North,0,66,South,10
-# Sorsol Town (22) - Route 1 (32)
-22,North,0,32,South,11
+# Route 1 (32) - Sorsol Town (22)
+32,South,11,22,North,0
 # Boren City (33) - Route 1 (32)
 33,South,0,32,North,10
 # Route 1 (Water) (78) - Route 1 (32)
@@ -96,7 +96,7 @@
 85,South,0,80,North,77
 # Filler (84) - Route 2 (2) (82)
 84,South,0,82,North,0
-# Route 1 (32) - Southern Pass (43)
-32,108,0,43,0,95
 # Filler (85) - Filler (84)
 85,West,0,84,East,13
+# Sorsol Town (22) - Southern Pass (43)
+22,97,0,43,0,135
